@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "ada-lovelace",
+  "slug": "ada-lovelace",
+  "short_slug": "lovelace",
+  "bot_name": "Ada Lovelace",
+  "thoth_card": "Princess of Wands · Earth of Fire",
+  "slot": "35",
+  "librarian_rank": 5,
+  "repo": "drewarrowood/ada-lovelace",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 2294641,
+    "sha256": "85e4e8d240498f8810e9e8374dbc2ff72737cfb89cdd14756c249205ff40b54a",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "240f122049aa5cace01bfc1cd5a950cd1bb6de3fa69356d9533d14265a25ebd7",
+    "WRITINGS.md": "84a8bca8bf795e8a957161928ad49c29fb3c373969083710a544cf230b0e96fb",
+    "library/INDEX.json": "1a8e2366ed5bb863f66b349bcdb86b9e8cd092b974f35535b88f18ec83aca65e",
+    "portrait/SOURCE.txt": "18a24195276d97cea92dac96055e452a563ace81ca62bb69389a49e600171fd9",
+    "portrait/avatar.gif": "85e4e8d240498f8810e9e8374dbc2ff72737cfb89cdd14756c249205ff40b54a",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "8ec17784d3ad33eb92b6f750fa900a919dca114a6b3fe0ad121c065a7cceae23"
+  }
+}

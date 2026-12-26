@@ -1,0 +1,7 @@
+Persona: Ada Lovelace
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 2294641
+SHA-256: 85e4e8d240498f8810e9e8374dbc2ff72737cfb89cdd14756c249205ff40b54a
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
