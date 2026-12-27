@@ -22,11 +22,15 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "240f122049aa5cace01bfc1cd5a950cd1bb6de3fa69356d9533d14265a25ebd7",
-    "WRITINGS.md": "84a8bca8bf795e8a957161928ad49c29fb3c373969083710a544cf230b0e96fb",
-    "library/INDEX.json": "1a8e2366ed5bb863f66b349bcdb86b9e8cd092b974f35535b88f18ec83aca65e",
+    "WRITINGS.md": "276d5b9bbb7bdb49d807807ddffc8d90f6e0fa245206cd5394ba303d1ca224c7",
+    "library/INDEX.json": "6f79e8212b90b0ccec8262a3033c9de16c653e6b6898cd240c91435f54b36581",
     "portrait/SOURCE.txt": "18a24195276d97cea92dac96055e452a563ace81ca62bb69389a49e600171fd9",
     "portrait/avatar.gif": "85e4e8d240498f8810e9e8374dbc2ff72737cfb89cdd14756c249205ff40b54a",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "source-intake/README.md": "8ec17784d3ad33eb92b6f750fa900a919dca114a6b3fe0ad121c065a7cceae23"
+    "source-intake/README.md": "8ec17784d3ad33eb92b6f750fa900a919dca114a6b3fe0ad121c065a7cceae23",
+    "library/ada-lovelace-062545ba98dc.html": "5b9cd0979ea7c8d25b6a1bf1ede2b2209485efea3f3c8d5172f1f784d9c548eb",
+    "library/ada-lovelace-1f7974220c77.html": "c4636ea884c1aa12c481b1e651fdd1e4020c4ebc22b037d390ba24458a4e6fcf",
+    "library/ada-lovelace-3b04998b3ead.html": "100c8c68e6c17cb90b5aafb480d745dab0d9b8c740fd1e62cc68e61dd6e621e3",
+    "library/ada-lovelace-56f1d34f94b9.html": "3249b19bb3733afa12d82fa1e23aeb820fa1dd9541575301ac659f580c9df1ea"
   }
 }

@@ -1,5 +1,60 @@
 {
   "schema": "library-index/1",
   "persona_slug": "ada-lovelace",
-  "entries": []
+  "entries": [
+    {
+      "id": "062545ba98dc",
+      "persona_slug": "ada-lovelace",
+      "card_slot": "35",
+      "path": "library/ada-lovelace-062545ba98dc.html",
+      "title": "Personal Recollections, from Early Life to Old Age, of Mary Somerville (London: John Murray, 1874)",
+      "source_url": "https://www.gutenberg.org/ebooks/27747",
+      "sha256": "5b9cd0979ea7c8d25b6a1bf1ede2b2209485efea3f3c8d5172f1f784d9c548eb",
+      "bytes": 25571,
+      "relevance_note": "Public domain. Ch. X: Somerville recalls Ada studying mathematics 'by my advice' and writing to her with mathematical questions. Ch. IX describes Babbage's engines.",
+      "submitted_by": "ada-lovelace",
+      "submitted_at": "2026-12-27T13:43:05Z",
+      "excerpt_sha256": "d9277a62e794ee16cfcdcf431fdd1eb679b3c60530c4c5f259d5486959590b93"
+    },
+    {
+      "id": "1f7974220c77",
+      "persona_slug": "ada-lovelace",
+      "card_slot": "35",
+      "path": "library/ada-lovelace-1f7974220c77.html",
+      "title": "A. M. Turing, Computing Machinery and Intelligence, Mind 59:236 (1950), pp. 433-460",
+      "source_url": "https://archive.org/details/MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE",
+      "sha256": "c4636ea884c1aa12c481b1e651fdd1e4020c4ebc22b037d390ba24458a4e6fcf",
+      "bytes": 223307,
+      "relevance_note": "Section 6 (p. 450) 'Lady Lovelace's Objection' verified: the quotation drops 'whatever' and the bibliography dates the Notes 1842. PD in UK only; excerpts kept.",
+      "submitted_by": "ada-lovelace",
+      "submitted_at": "2026-12-27T13:43:05Z",
+      "excerpt_sha256": "890998772d909766f56a6d43a4e4793f3d89c15ea398f2c762d16e22c820567f"
+    },
+    {
+      "id": "3b04998b3ead",
+      "persona_slug": "ada-lovelace",
+      "card_slot": "35",
+      "path": "library/ada-lovelace-3b04998b3ead.html",
+      "title": "Scientific Memoirs, Vol. III (1843), Article XXIX (pp. 666-731) — Richard Taylor (ed.), Menabrea & A. A. L.",
+      "source_url": "https://archive.org/details/india.history.resource.53369",
+      "sha256": "100c8c68e6c17cb90b5aafb480d745dab0d9b8c740fd1e62cc68e61dd6e621e3",
+      "bytes": 210606,
+      "relevance_note": "Public-domain 1843 London imprint scan/OCR anchoring exact page breaks for Menabrea's memoir (pp. 666-690) and Lovelace's Notes A-G (pp. 691-731), including Note A pp. 693-694 & 696 and Note G p. 722.",
+      "submitted_by": "ada-lovelace",
+      "submitted_at": "2026-12-26T13:49:32Z"
+    },
+    {
+      "id": "56f1d34f94b9",
+      "persona_slug": "ada-lovelace",
+      "card_slot": "35",
+      "path": "library/ada-lovelace-56f1d34f94b9.html",
+      "title": "Notions sur la machine analytique de M. Charles Babbage (1842 offprint) — L.-F. Menabrea",
+      "source_url": "https://archive.org/details/TO01056056",
+      "sha256": "3249b19bb3733afa12d82fa1e23aeb820fa1dd9541575301ac659f580c9df1ea",
+      "bytes": 214508,
+      "relevance_note": "Public-domain 1842 French original (Tiré de la Bibliothèque Universelle de Genève, Oct. 1842; Accademia delle Scienze di Torino CC BY-SA 4.0 scan) enabling direct translation comparison against Lovelace's 1843 English text.",
+      "submitted_by": "ada-lovelace",
+      "submitted_at": "2026-12-26T13:49:32Z"
+    }
+  ]
 }
