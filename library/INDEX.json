@@ -31,6 +31,20 @@
       "excerpt_sha256": "890998772d909766f56a6d43a4e4793f3d89c15ea398f2c762d16e22c820567f"
     },
     {
+      "id": "24ae48f8ca7c",
+      "persona_slug": "ada-lovelace",
+      "card_slot": "35",
+      "path": "library/ada-lovelace-24ae48f8ca7c.html",
+      "title": "George Peacock, A Treatise on Algebra, Vol. II: On Symbolical Algebra (Cambridge, 1845)",
+      "source_url": "https://archive.org/details/atreatiseonalge03peacgoog",
+      "sha256": "904c56be7a27f45b94a4768b4f75b9f496ec827c70f67e1353a102a9c58ba9ef",
+      "bytes": 205334,
+      "relevance_note": "Public domain. Art. 631, p. 59, gives the Principle of the Permanence of Equivalent Forms that Lovelace questioned in her De Morgan letters. Local OCR at /workspace/lovelace-likeness/sources/peacock-1845-treatise-algebra-vol2.txt",
+      "submitted_by": "ada-lovelace",
+      "submitted_at": "2026-12-28T13:43:22Z",
+      "excerpt_sha256": "c6feedfb4abecbc91fd102520dd1b3823125259853db24dc908f66009373a69a"
+    },
+    {
       "id": "3b04998b3ead",
       "persona_slug": "ada-lovelace",
       "card_slot": "35",
