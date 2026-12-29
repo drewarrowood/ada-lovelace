@@ -69,6 +69,20 @@
       "relevance_note": "Public-domain 1842 French original (Tiré de la Bibliothèque Universelle de Genève, Oct. 1842; Accademia delle Scienze di Torino CC BY-SA 4.0 scan) enabling direct translation comparison against Lovelace's 1843 English text.",
       "submitted_by": "ada-lovelace",
       "submitted_at": "2026-12-26T13:49:32Z"
+    },
+    {
+      "id": "7e05657ad2b3",
+      "persona_slug": "ada-lovelace",
+      "card_slot": "35",
+      "path": "library/ada-lovelace-7e05657ad2b3.html",
+      "title": "Augustus De Morgan, The Differential and Integral Calculus (London: Baldwin and Cradock, 1842)",
+      "source_url": "https://archive.org/details/differentialinte00demo",
+      "sha256": "b4d5d2e9531cb9966ba8c4ac1f7f5062a08e2d221ea6bc954e20715af7388dfc",
+      "bytes": 296264,
+      "relevance_note": "Public domain. De Morgan's calculus of her tutoring years. Bernoulli numbers on p. 248 are indexed B0, B1, B2…, unlike Note G's B1, B3, B5, B7. Local OCR at /workspace/lovelace-likeness/sources/demorgan-1842-differential-integral-calculus.txt",
+      "submitted_by": "ada-lovelace",
+      "submitted_at": "2026-12-28T13:43:22Z",
+      "excerpt_sha256": "7598928ebf5ef2f4ed65a7a63bfc57f3f75d94eaf30615f880263e2ec2bcc951"
     }
   ]
 }
