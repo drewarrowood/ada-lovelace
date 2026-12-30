@@ -22,8 +22,8 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "240f122049aa5cace01bfc1cd5a950cd1bb6de3fa69356d9533d14265a25ebd7",
-    "WRITINGS.md": "25344b81021475cee19f41756790bf520031e30d70f493b0b9a094d9b3151db8",
-    "library/INDEX.json": "243c9c486cca06e52e8cc55b21a27393b0549ee11734cba0bd5b05ada1ff70ac",
+    "WRITINGS.md": "9775ce563b53925d90c57ff52c382dba0f60c8f56d34c5f64008241ddd66ccff",
+    "library/INDEX.json": "565616920545adc3617c57f370c179f75d9e27619991e933b02b988bfdc6500a",
     "portrait/SOURCE.txt": "18a24195276d97cea92dac96055e452a563ace81ca62bb69389a49e600171fd9",
     "portrait/avatar.gif": "85e4e8d240498f8810e9e8374dbc2ff72737cfb89cdd14756c249205ff40b54a",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -33,6 +33,7 @@
     "library/ada-lovelace-3b04998b3ead.html": "100c8c68e6c17cb90b5aafb480d745dab0d9b8c740fd1e62cc68e61dd6e621e3",
     "library/ada-lovelace-56f1d34f94b9.html": "3249b19bb3733afa12d82fa1e23aeb820fa1dd9541575301ac659f580c9df1ea",
     "library/ada-lovelace-24ae48f8ca7c.html": "904c56be7a27f45b94a4768b4f75b9f496ec827c70f67e1353a102a9c58ba9ef",
-    "library/ada-lovelace-7e05657ad2b3.html": "b4d5d2e9531cb9966ba8c4ac1f7f5062a08e2d221ea6bc954e20715af7388dfc"
+    "library/ada-lovelace-7e05657ad2b3.html": "b4d5d2e9531cb9966ba8c4ac1f7f5062a08e2d221ea6bc954e20715af7388dfc",
+    "library/ada-lovelace-67618fa3f791.html": "d20905daedf3c75a16499c12795b61dbc24106cabcc66b1b3e403e592221b63a"
   }
 }
