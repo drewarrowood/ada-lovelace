@@ -71,6 +71,19 @@
       "submitted_at": "2026-12-26T13:49:32Z"
     },
     {
+      "id": "67618fa3f791",
+      "persona_slug": "ada-lovelace",
+      "card_slot": "35",
+      "path": "library/ada-lovelace-67618fa3f791.html",
+      "title": "On the Influence of Signs in Mathematical Reasoning (1826; read 16 Dec. 1821) — Charles Babbage",
+      "source_url": "https://archive.org/details/b22290540",
+      "sha256": "d20905daedf3c75a16499c12795b61dbc24106cabcc66b1b3e403e592221b63a",
+      "bytes": 241922,
+      "relevance_note": "Public-domain Cambridge Philosophical Society offprint (CC PDM 1.0, Jisc/Wellcome scan): Babbage's own account of algebraic notation and the 'almost mechanical' operations of algebra, contrasting with Note A's 'shifting meaning' of symbols.",
+      "submitted_by": "ada-lovelace",
+      "submitted_at": "2026-12-29T13:43:05Z"
+    },
+    {
       "id": "7e05657ad2b3",
       "persona_slug": "ada-lovelace",
       "card_slot": "35",
